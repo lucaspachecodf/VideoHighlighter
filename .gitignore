@@ -52,3 +52,16 @@ CodeCoverage/
 *.VisualState.xml
 TestResult.xml
 nunit-*.xml
+
+# Visual Studio local settings
+.vs/
+*.user
+*.suo
+
+# IDEs (opcional, caso use VS Code ou JetBrains Rider)
+.vscode/
+.idea/
+
+# Ferramentas externas ou executáveis locais
+Tools/*.exe
+/VideoHighlighter.API/Tools
