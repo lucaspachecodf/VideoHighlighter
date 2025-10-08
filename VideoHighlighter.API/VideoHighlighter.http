@@ -1,0 +1,6 @@
+@VideoHighlighter_HostAddress = http://localhost:5125
+
+GET {{VideoHighlighter_HostAddress}}/
+Accept: application/json
+
+###

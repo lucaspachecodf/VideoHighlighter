@@ -63,5 +63,4 @@ nunit-*.xml
 .idea/
 
 # Ferramentas externas ou executáveis locais
-Tools/*.exe
 /VideoHighlighter.API/Tools
